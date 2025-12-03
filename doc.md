@@ -28,3 +28,6 @@ git commit -m "additional config"
 npm version patch
 npm run build
 npm publish
+
+Потом мы просто перенесли с сервиса А папки, я сделал експорт всех файлов в нидексном, само собой оказалось что нет модулей типа "express-validator", ..., ставим все зависимости в этот пакет:
+npm install express express-validator cookie-session jsonwebtoken @types/cookie-session @types/express @types/jsonwebtoken
