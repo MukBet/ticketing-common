@@ -20,5 +20,11 @@ npm install typescript del-cli --save-dev
 
 Потом куча настроек в файлах конфигов, добавил файлі, папки
 
-Публикация новых правко, нового кода пакета:
+Публикация новых правок, нового кода пакета:
 git status
+git add .
+git commit -m "additional config"
+меняем версию пакета
+npm version patch
+npm run build
+npm publish
