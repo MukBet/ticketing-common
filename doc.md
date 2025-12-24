@@ -31,3 +31,19 @@ npm publish
 
 Потом мы просто перенесли с сервиса А папки, я сделал експорт всех файлов в нидексном, само собой оказалось что нет модулей типа "express-validator", ..., ставим все зависимости в этот пакет:
 npm install express express-validator cookie-session jsonwebtoken @types/cookie-session @types/express @types/jsonwebtoken
+
+В местах гже хочу использовать пакет делать:
+npm install @motway_ticketing/common@latest
+
+npm update @motway_ticketing/common
+
+Проверка версии пакета внутри пода:
+kubectl get pods
+kubectl exec -it auth-depl-594579994b-q9qfv -- sh
+cd /app/node_modules/@motway_ticketing/common
+cat package.json
+смотри version поле.
+
+Ыспользуй
+npm run pub что бы сделать флоу:
+"git add . && git commit -m 'updates' && npm version patch && npm run build && npm publish"
