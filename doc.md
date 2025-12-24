@@ -46,4 +46,4 @@ cat package.json
 
 Ыспользуй
 npm run pub что бы сделать флоу:
-"git add . && git commit -m 'updates' && npm version patch && npm run build && npm publish"
+git add . && git commit -m 'updates' && npm version patch && npm run build && npm publish
